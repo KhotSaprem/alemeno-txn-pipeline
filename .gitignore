@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+data/uploads/
+pgdata/
+.venv/
+*.egg-info/
+.DS_Store
